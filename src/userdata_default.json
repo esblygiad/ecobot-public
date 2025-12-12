@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "context": 0,
+    "username": "",
+    "bank": {
+        "balance": 500,
+        "last_stamp_daily": 0,
+        "last_stamp_weekly": 0
+    }
+}

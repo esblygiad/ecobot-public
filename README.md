@@ -1,1 +1,1 @@
-# ecobot-public
+# Economy Bot

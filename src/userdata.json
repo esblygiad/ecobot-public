@@ -1,0 +1,52 @@
+{
+    "1046996742735937587": {
+        "version":1,
+        "context":0,
+        "username":"mikacat29",
+        "bank": {
+            "balance": 4253,
+            "last_stamp_daily": 1765506192356,
+            "last_stamp_weekly": 1765439987891
+        }
+    },
+    "993550510009352233": {
+        "version":1,
+        "context":0,
+        "username":"brickdiggity.",
+        "bank": {
+            "balance": 3030,
+            "last_stamp_daily": 1765425257007,
+            "last_stamp_weekly": 1764825471315
+        }
+    },
+    "1098446968344285185": {
+        "version":1,
+        "context":0,
+        "username":"main_donut22",
+        "bank": {
+            "balance": 0,
+            "last_stamp_daily": 1765506255852,
+            "last_stamp_weekly": 0
+        }
+    },
+    "501054246225969164": {
+        "version":1,
+        "context":0,
+        "username":"dragontek21",
+        "bank": {
+            "balance": 0,
+            "last_stamp_daily": 1765520660412,
+            "last_stamp_weekly": 1765439978781
+        }
+    },
+    "450891389547315221": {
+        "version":1,
+        "context":0,
+        "username":"bbbali",
+        "bank": {
+            "balance": 0,
+            "last_stamp_daily": 1765425139650,
+            "last_stamp_weekly": 1765425184062
+        }
+    }
+}
